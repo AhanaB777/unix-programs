@@ -1,0 +1,1 @@
+find /root -name "*.tmp" -atime +15 -delete
